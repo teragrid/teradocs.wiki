@@ -1,6 +1,6 @@
 **[Fundamentals](https://github.com/teragrid/teradocs/wiki/)**
 - [Home](https://github.com/teragrid/teradocs/wiki/)
-- [Teragrid Whitepaper](https://github.com/teragrid/teradocs/wiki/White-Paper)
+- [Teragrid Whitepaper](https://github.com/teragrid/teradocs/wiki/Teragrid-White-Paper)
 - [Teragrid Introduction](https://github.com/teragrid/teradocs/wiki/Teragrid-introduction)
 - [Parkhill Framework](https://github.com/teragrid/teradocs/wiki/Parkhill-framework)
 - [Parkhill MVC Framework](https://github.com/teragrid/teradocs/wiki/Parkhill-mvc-framework)

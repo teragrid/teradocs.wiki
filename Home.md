@@ -1,6 +1,6 @@
 # Welcome to the Teragrid Wiki
 
-[![Documentation Chat](https:// s3-us-west-2.amazonaws.com/s.cdpn.io/266111/Twitter_Logo_Blue.svg)](https://twitter.com/teragrid18)
+[![Documentation Chat](https://img.shields.io/badge/gitter-Docs%20chat-4AB495.svg)](https://twitter.com/teragrid18)
 
 > Teragrid wiki covering all things related to Teragrid Network
 

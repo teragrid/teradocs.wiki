@@ -1,4 +1,4 @@
-**Basics**
+**Fundamentals**
 - [Home](https://github.com/teragrid/teradocs/wiki/)
 - [Teragrid Whitepaper](https://github.com/teragrid/teradocs/wiki/White-Paper)
 - [Teragrid Introduction](https://github.com/teragrid/teradocs/wiki/Teragrid-introduction)

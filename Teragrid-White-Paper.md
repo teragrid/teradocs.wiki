@@ -97,8 +97,6 @@ Tracking origin of goods and fighting against fake products are not being put en
 
 ## A Highly Practical Multi-Chains Platform
 
-### Teragrid: A Highly Practical Multi-Chains Platform
-
 In this paper, we present Teragrid which is a highly practical and novel blockchain infrastructure based on our throughout research on advantages and disadvantages of the up-to-date blockchain technology and its ecosystem. Teragrid blockchain is built with a mission to revolutionize marketplaces or platforms. We also have a long-term vision on building and enriching Teragrid ecosystem to boost the blockchain value and help contribute to transforming every aspect of society.
 
 ### Technological Contributions

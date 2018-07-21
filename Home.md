@@ -1,5 +1,5 @@
 # Welcome to the Teragrid Wiki
-[[Follow Us] (http://i.imgur.com/tXSoThF.png)](https://twitter.com/teragrid18)
+Follow Us(http://i.imgur.com/tXSoThF.png)(https://twitter.com/teragrid18)
 
 [![Documentation Chat](https://img.shields.io/badge/gitter-Docs%20chat-4AB495.svg)](https://gitter.im/teragrid/documentation)
 

@@ -10,8 +10,8 @@
 
 **[TeraLabs](https://github.com/teragrid/teradocs/wiki/TeraLabs)**
 
-- [Leagues and Cells Introduction](https://github.com/teragrid/teradocs/wiki/Leagues-cells-introduction), [FAQs](https://github.com/ethereum/wiki/wiki/Leagues-cells-FAQs)
-- [mFBA - Modified Federated Byzanine Agreement](https://github.com/teragrid/teradocs/wiki/mFBA) and [FAQs](https://github.com/teragrid/teradocs/wiki/mFBA-FAQs).
+- [Leagues and Cells Introduction](https://github.com/teragrid/teradocs/wiki/Leagues-cells-introduction) | [FAQs](https://github.com/ethereum/wiki/wiki/Leagues-cells-FAQs)
+- [mFBA - Modified Federated Byzanine Agreement](https://github.com/teragrid/teradocs/wiki/mFBA) | [FAQs](https://github.com/teragrid/teradocs/wiki/mFBA-FAQs).
 - [Current Blockchain Technology Problems](https://github.com/teragrid/teradocs/wiki/Problems)
 - [Teragrid Governance](https://github.com/teragrid/teradocs/wiki/Teragrid-governance)
 

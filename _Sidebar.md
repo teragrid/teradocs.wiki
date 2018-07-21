@@ -16,8 +16,15 @@
 - [Teragrid Governance](https://github.com/teragrid/teradocs/wiki/Teragrid-governance)
 
 **[Teragrid Ecosystem](https://github.com/teragrid/teradocs/wiki/Teragrid-Ecosystem)**
+- [TeraCoin: Teragrid Cryptocurrency](https://github.com/teragrid/teradocs/wiki/TeraCoin)
+- [TeraWallet: Teragrid Wallet](https://github.com/teragrid/teradocs/wiki/TeraWallet)
+- [TeraReal: A Decentralized Real Estate Platform](https://github.com/teragrid/teradocs/wiki/TeraReal)
+- [TeraFund: A Decentralized Crowdfunding Platform](https://github.com/teragrid/teradocs/wiki/TeraFund)
+- [TeraInsure:  A Blockchain-based Insurance Platform](https://github.com/teragrid/teradocs/wiki/TeraInsure)
 
 **[Dcodes Development](https://github.com/teragrid/teradocs/wiki/Dcodes-Development)**
+- [Exchange Integration](https://github.com/teragrid/teradocs/wiki/Exchange-Integration)
+- [Licensing](https://github.com/teragrid/teradocs/wiki/Licensing)
 
 **Infrastructure**
 - [Exchange Integration](https://github.com/teragrid/teradocs/wiki/Exchange-Integration)

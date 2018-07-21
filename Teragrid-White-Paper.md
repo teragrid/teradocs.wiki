@@ -95,7 +95,7 @@ Security is one of the most challenges for online marketplaces, especially centr
 
 Tracking origin of goods and fighting against fake products are not being put enough efforts not just in reality but also on online marketplaces. On the one hand, it is about the limitation of technology used in those kinds of platforms. There doesn’t exist a mechanism for the current online marketplaces to verify the origin of a listing with multi-laterals. The information of commodity should be confirmed and agreed transparently among multiple parties. On the other hand, it is also about the nature of centralization. Online marketplaces haven’t been investing adequately to solve completely the problem of listing quality. One reason is that they may have to sacrifice the significant number of their merchants because online marketplaces are two-sided business model. That, in turn, would hurt their revenue. Another one is that centralized systems are trust based model. Pushing trust and reputation responsibility to their customers including sellers and buyers could reduce remarkably the operation cost. Unlike their centralized counterparts, decentralized marketplaces would leverage blockchain technology in tracking origin of lisings and preventing mediocre ones, in order to bring more values to their users.
 
-### Technological Contributions
+## A Highly Practical Multi-Chains Platform
 
 ### Teragrid: A Highly Practical Multi-Chains Platform
 
@@ -135,5 +135,4 @@ Apart from our core applications, Teragrid has a long-term vision and strategy t
 ## Values for Agents
 
 ## Values for Marketplaces and Platforms
-
 

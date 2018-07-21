@@ -1,6 +1,6 @@
 # Welcome to the Teragrid Wiki
 
-[![Documentation Chat](<a href="https://twitter.com/teragrid18?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-show-count="false">Follow @teragrid18</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>](https://twitter.com/teragrid18)
+[![Documentation Chat](https:// s3-us-west-2.amazonaws.com/s.cdpn.io/266111/Twitter_Logo_Blue.svg)](https://twitter.com/teragrid18)
 
 > Teragrid wiki covering all things related to Teragrid Network
 

@@ -4,7 +4,7 @@
 
 > Teragrid wiki covering all things related to Teragrid Network
 
-This is the community maintained wiki covering all sorts of information on the next-generation peer-to-peer technology platform built by the Teragrid Network, including **Teragrid**, _A highly practical blockchain to revolutionize platform-based economy_, as well as its ecosystem.
+This is the community maintained wiki covering all sorts of information on the novel blockchain platform built by the Teragrid Network, including **Teragrid**, _A highly practical blockchain to revolutionize platform-based economy_, as well as its ecosystem.
 
 ## Getting started
 

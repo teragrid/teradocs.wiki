@@ -1,0 +1,13 @@
+| [Deutsch](https://github.com/teragrid/teradocs/wiki/%5BGerman%5D-Teragrid-TOC) 
+| [English](https://github.com/teragrid/teradocs/wiki) 
+| [Español](https://github.com/teragrid/teradocs/wiki/%5BSpanish%5D-Teragrid-TOC) 
+| [Français](https://github.com/teragrid/teradocs/wiki/%5BFrench%5D-Teragrid-TOC) 
+| [한국어](https://github.com/teragrid/teradocs/wiki/%5BKorean%5D-White-Paper) 
+| [Italiano](https://github.com/teragrid/teradocs/wiki/%5BItalian%5D-Teragrid-TOC) 
+| [Portuguese](https://github.com/teragrid/teradocs/wiki/%5BPortuguese%5D-White-Paper/)
+| [Română](https://github.com/teragrid/teradocs/wiki/%5BRomanian%5D-Cuprins) 
+| [العربية](https://github.com/teragrid/teradocs/wiki/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9)]
+| [فارسی](https://github.com/teragrid/teradocs/wiki/%5BPersian%5D-Teragrid-TOC) 
+| [中文(繁体)](https://github.com/teragrid/teradocs/wiki/%5BChinese%5D-Teragrid-TOC)
+| [中文(简体)](https://github.com/teragrid/teradocs/wiki/%5BSimplified-Chinese%5D-Teragrid-TOC)
+| [日本語](https://github.com/teragrid/teradocs/wiki/[Japanese]-Teragrid-TOC) 

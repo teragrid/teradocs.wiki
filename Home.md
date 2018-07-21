@@ -19,11 +19,11 @@ For getting started guides, see here
 
 See [here](https://github.com/teragrids/teradocs/wiki/Clients).
 
-## Status / Releases / Development timeline / Roadmap
+## Status | Releases | Development timeline | Roadmap
 
 See [here](https://github.com/teragrid/teradocs/wiki/Releases).
 
-## Don't get lost
+## Worth Noting
 
 If you have any question, check the [FAQS](https://github.com/teragrid/teradocs/wiki/FAQS) and [Glossary](https://github.com/teragrid/teradocs/wiki/Glossary).
 

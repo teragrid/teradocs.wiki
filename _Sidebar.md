@@ -15,7 +15,7 @@
 - [Current Blockchain Technology Problems](https://github.com/teragrid/teradocs/wiki/Problems)
 - [Teragrid Governance](https://github.com/teragrid/teradocs/wiki/Teragrid-governance)
 
-**[Teragrid Ecosystem](https://github.com/teragrid/teradocs/wiki/Teragrid-Ecosystem)**
+**[Teragrid Business Ecosystem](https://github.com/teragrid/teradocs/wiki/Teragrid-Ecosystem)**
 - [TeraCoin: Teragrid Cryptocurrency](https://github.com/teragrid/teradocs/wiki/TeraCoin)
 - [TeraWallet: Teragrid Wallet](https://github.com/teragrid/teradocs/wiki/TeraWallet)
 - [TeraReal: A Decentralized Real Estate Platform](https://github.com/teragrid/teradocs/wiki/TeraReal)

@@ -1,6 +1,6 @@
 # Welcome to the Teragrid Wiki
 
-[![Documentation chat](https://img.shields.io/badge/gitter-Docs%20chat-4AB495.svg)](https://gitter.im/Teragrid/Documentation)
+[![Documentation Chat](<a href="https://twitter.com/teragrid18?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-show-count="false">Follow @teragrid18</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>](https://twitter.com/teragrid18)
 
 > Teragrid wiki covering all things related to Teragrid Network
 

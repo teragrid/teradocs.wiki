@@ -12,7 +12,46 @@ Copyright © 2018 Teragrid
 
 Without permission, anyone may use, reproduce or distribute any material in this white paper for non-commercial and educational use (i.e., other than for a fee or for commercial purposes) provided that the original source and the applicable copyright notice are cited.
 
-**Table of contents**
+Table of Contents
+=================
+
+   * [A Highly Practical Blockchain To Revolutionize Platform-Based Economy](#a-highly-practical-blockchain-to-revolutionize-platform-based-economy)
+   * [Abstract.](#abstract)
+   * [Introduction](#introduction)
+   * [Motivation](#motivation)
+      * [Existing Blockchain Problems](#existing-blockchain-problems)
+         * [Marketplace/Platform-based economy problems](#marketplaceplatform-based-economy-problems)
+      * [A Highly Practical Multi-Chains Platform](#a-highly-practical-multi-chains-platform)
+         * [Technological Contributions](#technological-contributions)
+         * [Business Contributions](#business-contributions)
+   * [Value Proposition](#value-proposition)
+      * [Values for Industry Governance](#values-for-industry-governance)
+      * [Values for Buyers](#values-for-buyers)
+      * [Values for Sellers and Manufacturers](#values-for-sellers-and-manufacturers)
+      * [Values for Agents](#values-for-agents)
+      * [Values for Marketplaces and Platforms](#values-for-marketplaces-and-platforms)
+   * [Teragrid Design](#teragrid-design)
+      * [Multi-chain Support and Privacy Protection with Leagues and Cells](#multi-chain-support-and-privacy-protection-with-leagues-and-cells)
+      * [Consensus Protocols in Teragrid](#consensus-protocols-in-teragrid)
+      * [Parkhill Framework](#parkhill-framework)
+         * [Core Container](#core-container)
+         * [LawMaker: A Consensus Definition Built-in Tool](#lawmaker-a-consensus-definition-built-in-tool)
+         * [DealMaker: Dcodes Template Builder](#dealmaker-dcodes-template-builder)
+         * [D-LeagueChain](#d-leaguechain)
+         * [Parkhill MVC Framework](#parkhill-mvc-framework)
+         * [Payment Gateway](#payment-gateway)
+      * [Teragrid Components and APIs](#teragrid-components-and-apis)
+      * [Market Research and Analysis](#market-research-and-analysis)
+         * [Comparison​ ​To​ The ​Existing​ Blockchain Infrastructures](#comparison-to-the-existing-blockchain-infrastructures)
+         * [Comparison​ ​To​ The ​Existing​ Blockchain Characteristics](#comparison-to-the-existing-blockchain-characteristics)
+         * [Comparison​ ​To​ ​The Existing​ Blockchain Functionality](#comparison-to-the-existing-blockchain-functionality)
+   * [Teragrid Business Ecosystem](#teragrid-business-ecosystem)
+      * [TeraCoin: Teragrid Cryptocurrency](#teracoin-teragrid-cryptocurrency)
+      * [TeraWallet: Teragrid Wallet](#terawallet-teragrid-wallet)
+      * [TeraTalk: A Secure Message Platform Integrated in Teragrid](#teratalk-a-secure-message-platform-integrated-in-teragrid)
+      * [TeraReal: A Decentralized Real Estate Platform](#terareal-a-decentralized-real-estate-platform)
+      * [TeraFund: A Decentralized Crowdfunding Platform](#terafund-a-decentralized-crowdfunding-platform)
+      * [TeraInsure:  A Blockchain-based Insurance Platform](#terainsure--a-blockchain-based-insurance-platform)
 
 
 # Introduction

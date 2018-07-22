@@ -134,13 +134,12 @@ Apart from our core applications, Teragrid has a long-term vision and strategy t
 
 ## Values for Marketplaces and Platforms
 
-![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Architecture.png)
 
 # Teragrid Design
 
 ## Multi-chain Support and Privacy Protection with Leagues and Cells
 
-![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Architecture.png)
+![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Leagues-and-Cells.png)
 Figure1. League and Cell Concept
 
 Multi-chain support is considered as one of the key features of Teragrid Network. Teragrid is a decentralized grid comprised of sovereign parallel leagues. Each league is an independent, private or public blockchain with its own consensus algorithm and network configuration. And each league is a decentralized network of autonomous cells. Cell is an unit of computation in Teragrid. Moreover, cell is instantiated dynamically and it runs on a network node (physical machine) of Teragrid. In other words, cell is a logical or virtual network node, and each physical network node or peer in Teragrid has one or more cells running on it. The first and foremost blockchain of Teragrid is the Base League with  Teragrid default consensus algorithm - Modified Federated Byzantine Agreement (mFBA).
@@ -155,7 +154,7 @@ Teragrid is a multi-chain network, and each blockchain can set up its own consen
 
 In order to understand more about BFT and FBA, following here is the comparison table of available consensus algorithms and their corresponding blockchains:
 
-![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Architecture.png)
+![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Consensus%20Protocols.png)
 Figure 2. Consensus Protocols
 
 ## Parkhill Framework
@@ -164,7 +163,7 @@ Parkhill Framework is designed to be a powerful and flexible blockchain framewor
 
 In addition, the design also improves fault-tolerance of the system, if one of those services fail, others still continue to work. Since each service is independent and loosely coupled with others, each of them can be implemented by different language, which gives more flexibility to developers. More importantly, scalability, reusability, as well as efficiency are guaranteed in the framework. Parkhill Framework is easy to scale and integrate with third-party services. Components can be spread across multiple nodes without any geographic limitation in the entire Teragrid Network.
    
-![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Architecture.png)
+![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Parkhill%20Framework.png)
 Figure 3. Parkhill Framework Overview
 
 Parkhill Framework consists of key blockchain features broken down into modules. These modules are grouped into Core Container, LawMaker, D-LeagueChain, DealMaker and Parkhill MVC Framework as described in the above diagram.
@@ -173,7 +172,7 @@ Parkhill Framework consists of key blockchain features broken down into modules.
 
 Parkhill Core consists of Consensus Services, Blockchain Services and D-code Services as the following diagram.
 
-![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Architecture.png)
+![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Parkhill%20Core.png)
 Figure 4. Parkhill Core Components
 
 Consensus Services provide services for handling consensus work in Teragrid Network. Consensus Manager module is to manage all consensuses being used in the network, since Teragrid is a multi-chain blockchain platform which allows multiple chains or leagues with their own consensus protocol to co-exist. Consensus Protocols module supplies the definitions and settings of all consensus algorithms supported in Teragrid.
@@ -201,7 +200,7 @@ D-LeagueChain is built on top of Blockchain Services. It provides a higher-level
 
 ### Parkhill MVC Framework
 
-![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Architecture.png)
+![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Parkhill%20MVC%20Framework.png)
 Figure 5. Parkhill MVC Framework (WEB and REST)
 
 Like MVC Frameworks in high-level programming languages for web application development, Parkhill MVC Framework plays a key role to enable rapid development and deployment of a decentralized application in Teragrid.  However, nowadays web applications are not dominant as they did in the past. Instead, mobile applications became more popular than ever before because the advent of smartphones and mobile devices and also they have become more and more powerful. In addition, REST is widely adopted for software services and microservices-driven systems. As the matter of fact, building REST-based Web APIs should be treated equally as building web applications. For that reason, we have an innovative solution to tackle the d-apps development challenge by providing both Web and REST-based Web APIs in Parkhill MVC Framework.
@@ -216,7 +215,7 @@ By having a payment gateway, transactions in Teragrid will be conducted in witho
 
 ## Teragrid Components and APIs
 
-![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Architecture.png)
+![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Workflow.png)
 Figure 6. Read and Write Flow of Teragrid
 
 Teragrid Components on each network node consist of D-App (short for a Decentralized Application) and Teragrid Network. D-App communicates with Teragrid Network via an application blockchain interface named Asura. Asura is a middleware to convey the request and response messages between D-App and Teragrid Network. Apart from Parkhill Framework which contains key components of Teragrid, Coordinator module ensures that any updates to a blockchain or a leaguechain on one cell will be first verified and then broadcasted to other cells in a certain league or cross-leagues via the Base league to reach a consensus. After achieving an agreement among members or cells of the league, the updates will be written irreversibly to the corresponding leaguechain.
@@ -237,13 +236,13 @@ Figure 7. Blockchain Infrastructures
 
 ### Comparison​ ​To​ The ​Existing​ Blockchain Characteristics
 
-![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Architecture.png)
+![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Infrastructures.png)
 Figure 8. Blockchain Characteristics
 
 
 ### Comparison​ ​To​ ​The Existing​ Blockchain Functionality
 
-![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Architecture.png)
+![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Functionality.png)
 Figure 9. Blockchain Functionality
 
 

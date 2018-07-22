@@ -15,8 +15,6 @@ Without permission, anyone may use, reproduce or distribute any material in this
 Table of Contents
 =================
 
-   * [A Highly Practical Blockchain To Revolutionize Platform-Based Economy](#a-highly-practical-blockchain-to-revolutionize-platform-based-economy)
-   * [Abstract.](#abstract)
    * [Introduction](#introduction)
    * [Motivation](#motivation)
       * [Existing Blockchain Problems](#existing-blockchain-problems)

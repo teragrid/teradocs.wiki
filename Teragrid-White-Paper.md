@@ -134,3 +134,4 @@ Apart from our core applications, Teragrid has a long-term vision and strategy t
 
 ## Values for Marketplaces and Platforms
 
+![block_picture.jpg](https://github.com/teragrid/teradocs/resources/Architecture.png)

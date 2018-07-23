@@ -22,12 +22,6 @@ Table of Contents
       * [A Highly Practical Multi-Chains Platform](#a-highly-practical-multi-chains-platform)
          * [Technological Contributions](#technological-contributions)
          * [Business Contributions](#business-contributions)
-   * [Value Proposition](#value-proposition)
-      * [Values for Industry Governance](#values-for-industry-governance)
-      * [Values for Buyers](#values-for-buyers)
-      * [Values for Sellers and Manufacturers](#values-for-sellers-and-manufacturers)
-      * [Values for Agents](#values-for-agents)
-      * [Values for Marketplaces and Platforms](#values-for-marketplaces-and-platforms)
    * [Teragrid Design](#teragrid-design)
       * [Multi-chain Support and Privacy Protection with Leagues and Cells](#multi-chain-support-and-privacy-protection-with-leagues-and-cells)
       * [Consensus Protocols in Teragrid](#consensus-protocols-in-teragrid)
@@ -111,19 +105,6 @@ Last but not least, in order to grow and strengthen Teragrid blockchain infrastr
 Two key components in Teragrid ecosystem are TeraCoin and TeraWallet. They will facilitate cross-chain payments and transactions seamlessly. TeraCoin is our built-in cryptocurrency which shares the same characteristics with Bitcoin, Ether and so on. TeraWallet will be used by our users in Teragrid Network to manage their cryptocurrencies, tokens, and perform payments and transactions with other TeraWallets in the network in the most convenient way. Furthermore, as we notice the importance of having a secure and private communication among users in the network, Teragrid also develop an in-house messaging application named TeraTalk.
 
 Apart from our core applications, Teragrid has a long-term vision and strategy to partner with other businesses to work closely with them for developing and deploying their decentralized applications on our blockchain infrastructure. We strongly believe that by emphasizing our resources on supporting our partners, who possess great business experiences in their zone, to help them succeed what they are best at , it would eventually value much more to our customers and partners.
-
-# Value Proposition
-
-## Values for Industry Governance 
-
-## Values for Buyers
-
-## Values for Sellers and Manufacturers
-
-## Values for Agents
-
-## Values for Marketplaces and Platforms
-
 
 # Teragrid Design
 

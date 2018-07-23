@@ -5,13 +5,14 @@
 - [Parkhill Framework](https://github.com/teragrid/teradocs/wiki/Teragrid-White-Paper#parkhill-framework)
 - [Parkhill MVC Framework](https://github.com/teragrid/teradocs/wiki/Teragrid-White-Paper#parkhill-mvc-framework)
 - [Asura Introduction](https://github.com/teragrid/teradocs/wiki/Asura-introduction)
+- [Roadmap](https://github.com/teragrid/teradocs/wiki/Roadmap)
 - [Releases](https://github.com/teragrid/teradocs/wiki/Releases)
 - [FAQs](https://github.com/teragrid/teradocs/wiki/FAQs)
 
 **[TeraLabs](https://github.com/teragrid/teradocs/wiki/TeraLabs)**
 
-- [Leagues and Cells Introduction](https://github.com/teragrid/teradocs/wiki/Leagues-cells-introduction) | [FAQs](https://github.com/ethereum/wiki/wiki/Leagues-cells-FAQs)
-- [mFBA - Modified Federated Byzanine Agreement](https://github.com/teragrid/teradocs/wiki/mFBA) | [FAQs](https://github.com/teragrid/teradocs/wiki/mFBA-FAQs).
+- [Leagues and Cells Introduction](https://github.com/teragrid/teradocs/wiki/Leagues-cells-introduction)
+- [mFBA - Modified Federated Byzanine Agreement](https://github.com/teragrid/teradocs/wiki/mFBA)
 - [Current Blockchain Technology Problems](https://github.com/teragrid/teradocs/wiki/Problems)
 - [Teragrid Governance](https://github.com/teragrid/teradocs/wiki/Teragrid-governance)
 

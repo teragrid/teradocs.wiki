@@ -1,7 +1,4 @@
-# Roadmap
-
-With an aim to bring Teragrid to life, following here is the roadmap outline to define milestones we'd like to achieve: 
-
+With an aim to bring Teragrid to life as planed, following here is the roadmap outline to define milestones we'd like to achieve: 
 
 **Contents**
 

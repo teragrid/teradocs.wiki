@@ -12,7 +12,7 @@
 **[TeraLabs](https://github.com/teragrid/teradocs/wiki/TeraLabs)**
 
 - [Leagues and Cells Introduction](https://github.com/teragrid/teradocs/wiki/Leagues-cells-introduction)
-- [mFBA - Modified Federated Byzanine Agreement](https://github.com/teragrid/teradocs/wiki/mFBA)
+- [FBA - Federated Byzanine Agreement](https://github.com/teragrid/teradocs/wiki/FBA)
 - [Current Blockchain Technology Problems](https://github.com/teragrid/teradocs/wiki/Problems)
 - [Teragrid Governance](https://github.com/teragrid/teradocs/wiki/Teragrid-governance)
 

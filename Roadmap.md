@@ -3,13 +3,13 @@ With an aim to bring Teragrid to life as planed, following here is the roadmap o
 **Contents**
 
 - [<strong>Phase 1</strong>: Parkhill Core Container](#phase-1-parkhill-core-container)
-- [<strong>Phase 2</strong>: Multi-chain support with leagues and cells concept](#strongphase-1strong-multi-chain-support-with-leagues-and-cells-concept)
-- [<strong>Phase 3</strong>: Asura](#strongphase-1strong-asura)
-- [<strong>Phase 4</strong>: Parkhill Framework Development](#strongphase-1strong-parkhill-framework-development)
-- [<strong>Phase 5</strong>: Parkhill MVC Framework](#strongphase-1strong-parkhill-mvc-framework)
-- [<strong>Phase 6</strong>: Multi-consensus support in Parkhill](#strongphase-1strong-multi-consensus-support-in-parkhill)
-- [<strong>Phase 7</strong>: TeraCoin and TeraWallet](#strongphase-1strong-teracoin-and-terawallet)
-- [<strong>Phase 8 to N</strong>: Build and Development of Teragrid Ecosystem](#strongphase-1strong-build-and-development-of-teragrid-ecosystem)
+- [<strong>Phase 2</strong>: Multi-chain support with leagues and cells concept](#phase-2-multi-chain-support-with-leagues-and-cells-concept)
+- [<strong>Phase 3</strong>: Asura](#phase-3-asura)
+- [<strong>Phase 4</strong>: Parkhill Framework Development](#phase-4-parkhill-framework-development)
+- [<strong>Phase 5</strong>: Parkhill MVC Framework](#phase-5-parkhill-mvc-framework)
+- [<strong>Phase 6</strong>: Multi-consensus support in Parkhill](#phase-6-multi-consensus-support-in-parkhill)
+- [<strong>Phase 7</strong>: TeraCoin and TeraWallet](#phase-7-teracoin-and-terawallet)
+- [<strong>Phase 8 to N</strong>: Build and Development of Teragrid Ecosystem](#phase-8-build-and-development-of-teragrid-ecosystem)
 
 # Phase 1: Parkhill Core Container
 # Phase 2: Multi-chain support with leagues and cells concept(The Grid project)

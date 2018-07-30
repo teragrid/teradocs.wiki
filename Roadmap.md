@@ -9,7 +9,7 @@ With an aim to bring Teragrid to life as planed, following here is the roadmap o
 - [<strong>Phase 5</strong>: Parkhill MVC Framework](#phase-5-parkhill-mvc-framework)
 - [<strong>Phase 6</strong>: Multi-consensus support in Parkhill](#phase-6-multi-consensus-support-in-parkhill)
 - [<strong>Phase 7</strong>: TeraCoin and TeraWallet](#phase-7-teracoin-and-terawallet)
-- [<strong>Phase 8 to N</strong>: Build and Development of Teragrid Ecosystem](#phase-8-to-N-build-and-development-of-teragrid-ecosystem)
+- [<strong>Phase 8 to N</strong>: Build and Development of Teragrid Ecosystem](#phase-8-to-n-build-and-development-of-teragrid-ecosystem)
 
 # Phase 1: Parkhill Core Container
 # Phase 2: Multi-chain support with leagues and cells concept(The Grid project)

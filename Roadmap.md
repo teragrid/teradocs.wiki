@@ -11,7 +11,7 @@ With an aim to bring Teragrid to life as planed, following here is the roadmap o
 - [<strong>Phase 7</strong>: TeraCoin and TeraWallet](#strongphase-1strong-teracoin-and-terawallet)
 - [<strong>Phase 8 to N</strong>: Build and Development of Teragrid Ecosystem](#strongphase-1strong-build-and-development-of-teragrid-ecosystem)
 
-# <strong>Phase 1</strong>: Parkhill Core Container
+# <strong>Phase 1</strong> Parkhill Core Container
 # Phase 2: Multi-chain support with leagues and cells concept(The Grid project)
 # Phase 3: Asura (Service Abstract Layer)
 # Phase 4: Parkhill Framework Development

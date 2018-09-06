@@ -4,7 +4,7 @@
 - [Teragrid Introduction](https://github.com/teragrid/teradocs/wiki/Teragrid-White-Paper#introduction)
 - [Parkhill Framework](https://github.com/teragrid/teradocs/wiki/Teragrid-White-Paper#parkhill-framework)
 - [Parkhill MVC Framework](https://github.com/teragrid/teradocs/wiki/Teragrid-White-Paper#parkhill-mvc-framework)
-- [Asura Introduction](https://github.com/teragrid/teradocs/wiki/Asura-introduction)
+- [Asura Introduction](https://github.com/teragrid/asura)
 - [Roadmap](https://github.com/teragrid/teradocs/wiki/Roadmap)
 - [Releases](https://github.com/teragrid/teradocs/wiki/Releases)
 - [FAQs](https://github.com/teragrid/teradocs/wiki/FAQs)

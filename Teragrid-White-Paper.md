@@ -6,7 +6,7 @@
 
 # Abstract.
 Blockchain technology has been booming with a dozen of prevailing blockchain infrastructures or platforms since a couple of years ago, as much fueled by cryptocurrency speculators. Apart from cryptocurrencies, admitted that blockchain has made a significant leap forward from its original founder - Bitcoin, however there is still a huge gap between the technology development and its adoption in reality.  There exist some main reasons to cause/explain the issue, including costliness, scalability and deployability problem.
-This paper introduces new blockchain Teragrid, which is a highly practical blockchain and novel infrastructure in order to seal the gap between blockchain development and its real-life adoption by enabling rapid development and painless deployment of blockchain technology in a wide range of business sectors. Teragrid provides a reasonable solution to tackle the current blockchain problems by building an infrastructure/platform with much deliberation on low cost, high scalability and customizability with modularity approach, firm security and privacy with multi-leagues concept,  high deployability and adoptability with a built-in decentralized application Parkhill MVC (a.k.a Model-View-Controller) Framework.
+This paper introduces new blockchain Teragrid, which is a highly practical blockchain and novel infrastructure in order to seal the gap between blockchain development and its real-life adoption by enabling rapid development and painless deployment of blockchain technology in a wide range of business sectors. Teragrid provides a reasonable solution to tackle the current blockchain problems by building an infrastructure/platform with much deliberation on low cost, high scalability and customizability with modularity approach, firm security and privacy with multi-league concept,  high deployability and adoptability with a built-in decentralized application Parkhill MVC (a.k.a Model-View-Controller) Framework.
 
 Copyright © 2018 Teragrid
 
@@ -19,7 +19,7 @@ Table of Contents
    * [Motivation](#motivation)
       * [Existing Blockchain Problems](#existing-blockchain-problems)
          * [Marketplace/Platform-based economy problems](#marketplaceplatform-based-economy-problems)
-      * [A Highly Practical Multi-Chains Platform](#a-highly-practical-multi-chains-platform)
+      * [A Highly Practical Multi-Chain Platform](#a-highly-practical-multi-chains-platform)
          * [Technological Contributions](#technological-contributions)
          * [Business Contributions](#business-contributions)
    * [Teragrid Design](#teragrid-design)

@@ -117,7 +117,7 @@ Multi-chain support is considered as one of the key features of Teragrid Network
 
 Once a cell is spawn, it will belong to the Base league as default. Later on, the cell can join or leave other leagues at will, however it is always a part of the Base. This design allows Teragrid avoiding the single point of failure as mentioned in the section 1. More importantly, by having the Base league, transactions from cell X in league A to cell Y in league B for instance, can go directly as in the same blockchain or league, because both cell X and Y by birth belong to the same Base league. Therefore, transactions in Teragrid can be made cross blockchains smoothly, securely and without a need for a liquid exchange or a trusted third party. As a result, you are able to send or receive token or cryptocurrency of a league to or from other league in Teragrid Network without using a side-chain approach as in other blockchain infrastructures or networks such as Ethereum.
 
-In addition, multi-leagues or multi-chains in Teragrid improve privacy and enable scalability as well. Each league, which is considered as a self-governing shard (referred to sharding technique in database), conducts its consensus process parallel and independently with others. Therefore, it helps boost the overall system performance and eventually makes Teragrid scalable. 
+In addition, multi-league or multi-chain in Teragrid improve privacy and enable scalability as well. Each league, which is considered as a self-governing shard (referred to sharding technique in database), conducts its consensus process parallel and independently with others. Therefore, it helps boost the overall system performance and eventually makes Teragrid scalable. 
 
 ## Consensus Protocols in Teragrid
 

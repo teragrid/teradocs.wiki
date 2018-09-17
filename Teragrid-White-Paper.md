@@ -103,6 +103,8 @@ Last but not least, in order to grow and strengthen Teragrid blockchain infrastr
 ### Business Contributions
 
 Two key components in Teragrid ecosystem are TeraCoin and TeraWallet. They will facilitate cross-chain payments and transactions seamlessly. TeraCoin is our built-in cryptocurrency which shares the same characteristics with Bitcoin, Ether and so on. However, to prevent volatility of cryptocurrency, Teragrid introduces a novel solution by separating two different characteristics of cryptocurrency, including stoke and currency. Teracoin will represent as shares and will be traded on the exchanges, which allows its price being fluctuated. Teratoken will represent currency or payment means and will be used internally only in Teragrid services or Dcodes. In addition, Teracoin and Teratoken will be exchangeable back and forth via TeraWallet.
+![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/TeracoinvsTeratoken.png)
+Figure0. Teracoin vs. Teratoken
 
 TeraWallet will be used by our users in Teragrid Network to manage their cryptocurrencies, tokens, and perform payments and transactions with other TeraWallets in the network in the most convenient way. Furthermore, as we notice the importance of having a secure and private communication among users in the network, Teragrid also develop an in-house messaging application named TeraTalk.
 

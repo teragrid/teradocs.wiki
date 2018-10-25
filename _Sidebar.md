@@ -13,7 +13,7 @@
 
 - [Leagues and Cells Introduction](https://github.com/teragrid/teradocs/wiki/Teragrid-Technical-White-Paper#multi-chain-support-and-privacy-protection-with-leagues-and-cells)
 - [TCP - Teragrid Consensus Protocol](https://github.com/teragrid/teradocs/wiki/TCP)
-- [FBA - Federated Byzanine Agreement](https://github.com/teragrid/teradocs/wiki/FBA)
+- [FBA - Federated Byzanine Agreement](https://www.stellar.org/papers/stellar-consensus-protocol.pdf)
 - [Current Blockchain Technology Problems](https://github.com/teragrid/teradocs/wiki/Problems)
 - [Teragrid Governance](https://github.com/teragrid/teradocs/wiki/Teragrid-governance)
 

@@ -18,7 +18,7 @@ Table of Contents
    * [Introduction](#introduction)
    * [Motivation](#motivation)
       * [Existing Blockchain Problems](#existing-blockchain-problems)
-      * [Platform-based economy problems](#platform-based-economy-problems)
+      * [Platform-based Economy Problems](#platform-based-economy-problems)
       * [A Highly Practical Multi-Chain Platform](#a-highly-practical-multi-chains-platform)
          * [Technological Contributions](#technological-contributions)
          * [Business Contributions](#business-contributions)

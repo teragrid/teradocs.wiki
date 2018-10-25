@@ -11,7 +11,7 @@
 
 **[TeraLabs](https://github.com/teragrid/teradocs/wiki/TeraLabs)**
 
-- [Leagues and Cells Introduction](https://github.com/teragrid/teradocs/wiki/Leagues-cells-introduction)
+- [Leagues and Cells Introduction](https://github.com/teragrid/teradocs/wiki/Teragrid-Technical-White-Paper#multi-chain-support-and-privacy-protection-with-leagues-and-cells)
 - [TCP - Teragrid Consensus Protocol](https://github.com/teragrid/teradocs/wiki/TCP)
 - [FBA - Federated Byzanine Agreement](https://github.com/teragrid/teradocs/wiki/FBA)
 - [Current Blockchain Technology Problems](https://github.com/teragrid/teradocs/wiki/Problems)

@@ -1,0 +1,1 @@
+For the future plan, we might want to roll out our own consensus protocol. 

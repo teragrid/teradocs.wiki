@@ -25,12 +25,12 @@ Table of Contents
    * [Teragrid Design](#teragrid-design)
       * [Multi-chain Support and Privacy Protection with Leagues and Cells](#multi-chain-support-and-privacy-protection-with-leagues-and-cells)
       * [Consensus Protocols in Teragrid](#consensus-protocols-in-teragrid)
-      * [Parkhill Framework](#parkhill-framework)
+      * [Blokchain Framework Parkhill](#blockchain-framework-parkhill)
          * [Core Container](#core-container)
          * [LawMaker: A Consensus Definition Built-in Tool](#lawmaker-a-consensus-definition-built-in-tool)
          * [DealMaker: Dcodes Template Builder](#dealmaker-dcodes-template-builder)
          * [D-LeagueChain](#d-leaguechain)
-         * [Parkhill MVC Framework](#parkhill-mvc-framework)
+         * [Framework Parkhill](#parkhill)
          * [Payment Gateway](#payment-gateway)
       * [Teragrid Components and APIs](#teragrid-components-and-apis)
       * [Market Research and Analysis](#market-research-and-analysis)
@@ -173,7 +173,7 @@ Smart contract is fundamentally a state machine or transition machine with contr
 
 D-LeagueChain is built on top of Blockchain Services. It provides a higher-level APIs of Blockchain Services to other modules such as Parkhill MVC Framework. D-LeagueChain stores transactions taking place in a particular league or cross-leagues (through the Base league) in Teragrid Network.
 
-### Parkhill - MVC Framework
+### Parkhill
 
 ![block_picture.jpg](https://github.com/teragrid/teradocs/blob/master/resources/Parkhill%20MVC%20Framework.png)
 Figure 5. Parkhill MVC Framework (WEB and REST)
@@ -236,4 +236,4 @@ Building and developing Teragrid ecosystem are our ultimate goals to increase th
 
 One of the limitations that Teragrid Network has is that it is a permissioned blockchain infrastructure using semi-trusted consensus protocol FBA as default. One of the reasons that we have designed Teragrid Network as a permissioned one is that we put scalability, security and privacy as the highest priority rather than public and full decentralization. Another reason is that with the limitation of current blockchain technology including consensus protocols causes a fully-decentralized blockchain impractical or infeasible due to storage, throughput and scalability problem as seen in Bitcoin, Ethereum and other public blockchains.
  
-To address the limitations of the current blockchain technology, we have defined a set of criteria for our own blockchain infrastructure. In more details, Teragrid Network provides rational solutions to achieve low cost, high scalability and customizability with highly-efficent consesus classes and modularity approach. And firm security and privacy protection with multi-league concept, high deployability and adoptability with a built-in blockchain framework Parkhill. All in all, Teragrid Network is designed and built to be a highly practical blockchain platform. 
+To address the limitations of the current blockchain technology, we have defined a set of criteria for our own blockchain infrastructure. In more details, Teragrid Network provides rational solutions to achieve low cost, high scalability and customizability with highly-efficent consesus protocols and modularity approach. And firm security and privacy protection with multi-league concept, high deployability and adoptability with a built-in blockchain framework Parkhill. All in all, Teragrid Network is designed and built to be a highly practical blockchain platform. 

@@ -184,7 +184,7 @@ Parkhill consists of three main modules View, Model and URL Dispatcher. View sup
 
 ### Payment Gateway
 
-Without limitation to transactions in Teragrid-powered tokens or cryptocurrencies, we plan to build and integrate a payment gateway in Teragrid Network to support a wide range of tokens or cryptocurrencies from other blockchain platforms such as Bitcoin and Ethereum. We may have a strategic partner with some of decentralized exchange platforms such as Kyber Network to realize our vision. 
+Without limitation to transactions in Teragrid-powered tokens or cryptocurrencies, we plan to build and integrate a payment gateway in Teragrid Network to support a wide range of tokens or cryptocurrencies from other blockchain platforms such as Bitcoin and Ethereum. We may have a strategic partner with some of decentralized exchange platforms such as Kyber Network[https://kyber.network] to realize our vision. 
 
 By having a payment gateway, transactions in Teragrid will be conducted in without any restrictions to any kinds of tokens or cryptocurrencies. That, in turn, would help reduce significantly transaction and exchange fee, as well as the payment convenience that our users would experience during their engagement in Teragrid Network.
 

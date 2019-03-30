@@ -12,8 +12,8 @@ To get the basic concepts of Teragrid visit [http://teragrid.network](http://ter
 
 For getting started guides, see here
 
-* [Step-by-Step Guide: Getting Started with TeraWallet](https://medium.com/@teragrid/step-by-step-guide-getting-started-with-terawallet)
-* [Create a Hello World Dcode in Teragrid](https://www.teragrid.network/greeter)
+* [Step-by-Step Guide: Getting Started with Teragrid](https://teragrid.readthedocs.io)
+* [Create the first blockchain app on Teragrid](https://teragrid.readthedocs.io/en/latest/getting-started.html)
 
 ## Downloads
 

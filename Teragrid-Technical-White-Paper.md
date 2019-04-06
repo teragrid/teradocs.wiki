@@ -45,7 +45,7 @@ Table of Contents
       * [TeraFund: A Decentralized Crowdfunding Platform](#terafund-a-decentralized-crowdfunding-platform)
       * [TeraInsure:  A Blockchain-based Insurance Platform](#terainsure--a-blockchain-based-insurance-platform)
 
-   * [Limitation and Conclusion](#limitation-and-conclusion)
+   * [Limitations and Conclusion](#limitations-and-conclusion)
 
 # Introduction
 
@@ -232,7 +232,7 @@ Building and developing Teragrid ecosystem are our ultimate goals to increase th
 ## TeraFund: A Decentralized Crowdfunding Platform
 ## TeraInsure:  A Blockchain-based Insurance Platform
 
-# Limitation and Conclusion
+# Limitations and Conclusion
 
 One of the limitations that Teragrid Network has is that it is a permissioned blockchain infrastructure using semi-trusted consensus protocol FBA as default. One of the reasons that we have designed Teragrid Network as a permissioned one is that we put scalability, security and privacy as the highest priority rather than public and full decentralization. Another reason is that with the limitation of current blockchain technology including consensus protocols causes a fully-decentralized blockchain impractical or infeasible due to storage, throughput and scalability problem as seen in Bitcoin, Ethereum and other public blockchains.
  
